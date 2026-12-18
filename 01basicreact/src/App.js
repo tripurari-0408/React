@@ -1,7 +1,10 @@
+import Chai from './chai.js'
 
 function App() {
   return (
-    <h1>Hello, World! | Chai aur React with Vite</h1>
+    <>
+      <Chai />    
+      <h3>welcome Back!</h3>
   </>
   );
 }
