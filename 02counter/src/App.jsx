@@ -6,31 +6,36 @@ import './App.css'
 
 function App() {
 
-  let [counter, setCounter] = useState(15)
+  let [Counter, setCounter] = useState(15)
 
   // let counter = 15
 
   const addValue = () => {
     // counter = counter + 1
-    setCounter(counter+1)
+    setCounter(prevCounter => prevCounter + 1)
+    setCounter(prevCounter => prevCounter + 1)
+    setCounter(prevCounter => prevCounter + 1)
+    setCounter(prevCounter => prevCounter + 1)
     // console.log("clicked", counter);
   }
 
   const removeValue = () => {
     // counter = counter - 1
-    setCounter(counter-1)
+    setCounter(prevCounter => prevCounter - 1)
+    setCounter(prevCounter => prevCounter - 1)
+    setCounter(prevCounter => prevCounter - 1)
     // console.log("clicked", counter);
   }
 
   return (
     <>
       <h1>Vite + React</h1>
-      <h2>Counter Value: {counter}</h2>
+      <h2>Counter Value: {Counter}</h2>
       
-      <button onClick={addValue}>Add value {counter}</button>  
+      <button onClick={addValue}>Add value {Counter}</button>  
       <br />
-      <button onClick={removeValue}>Remove value {counter}</button>  
-      <p>Footer: {counter}</p>
+      <button onClick={removeValue}>Remove value {Counter}</button>  
+      <p>Footer: {Counter}</p>
       </>
   )
 }
