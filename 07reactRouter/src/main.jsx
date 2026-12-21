@@ -1,10 +1,19 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
-import App from './App.jsx'
-import { createBrowserRouter, createRoutesFromElements, RouterProvider } from 'react-router-dom'
+import {
+  createBrowserRouter,
+  createRoutesFromElements,
+  Route,
+  RouterProvider,
+} from 'react-router-dom'
+import About from './Components/About/About.jsx'
+import Contact from './Components/Contacts/Contacts.jsx'
+import Home from './Components/Home/Home.jsx'
+import Layout from './Components/Layout/Layout.jsx'
 import User from './Components/User/User.jsx'
-import Github, {githubInfoLoader} from './Components/Github/Github.jsx'
+import Github from './Components/Github/Github.jsx'
+import { githubInfoLoader } from './Components/Github/githubInfoLoader.js'
 
 
 // const router = createBrowserRouter([
@@ -26,13 +35,13 @@ import Github, {githubInfoLoader} from './Components/Github/Github.jsx'
 
 const router = createBrowserRouter(
   createRoutesFromElements(
-    <router path='/' element={<Layout />}>
-      <router path='' element={<Home />} />
-      <router path='Contact' element={<About />} />
-      <router path='Contact' element={<Contact />} />
-      <router path='user/:user' element={<User />} />
-      <router loader={({})} path='github' element={<Github />} />
-    </router>
+    <Route path="/" element={<Layout />}>
+      <Route index element={<Home />} />
+      <Route path="about" element={<About />} />
+      <Route path="contact" element={<Contact />} />
+      <Route path="user/:user" element={<User />} />
+      <Route path="github" element={<Github />} loader={githubInfoLoader} />
+    </Route>
   )
 )
 
