@@ -12,34 +12,6 @@ function App() {
           className="w-12 h-12 object-cover rounded-full"
         />
         <h1 className="text-xl text-black-000 text-white ">Articles</h1>
-        <button className="md:hidden text-3xl" onClick={() => setNav(!nav)}>
-          {nav ? "✕" : "☰"}
-        </button>
-        {nav && (
-          <ul className="md:hidden flex flex-col gap-4 mt-4">
-            <li>
-              <a href="#home" onClick={() => setNav(false)}>
-                Home
-              </a>
-            </li>
-            <li>
-              <a href="#about" onClick={() => setNav(false)}>
-                About
-              </a>
-            </li>
-            <li>
-              <a href="#services" onClick={() => setNav(false)}>
-                Services
-              </a>
-            </li>
-            <li>
-              <a href="#contact" onClick={() => setNav(false)}>
-                Contact
-              </a>
-            </li>
-          </ul>
-        )}
-
         <div className=" space-x-4 static hidden md:flex gap-8">
           <a
             href="/home"
@@ -78,16 +50,6 @@ function App() {
         </div>
       </head>
       <main className="rounded-sm p-0.5 flex">
-        <div className="text-xl bg-green-800 max-w-8 pt-20">
-          <ul className=" rotate-">
-            <li>
-              <a href="#Introduction">more</a>
-            </li>
-            <li>
-              <a href="#more">Introduction</a>
-            </li>
-          </ul>
-        </div>
         <section className="bg-gray-800 ">
           <h3 className="text-2xl font-bold text-blue-800 mb-3">
             TailwindCSS: Utility class
