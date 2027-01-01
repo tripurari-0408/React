@@ -42,7 +42,7 @@ function App() {
           <input
             className="bg-white"
             type="text"
-            placeholder="Search quary..."
+            placeholder="Search query..."
           />
           <button className="border-pink-200 bg-black text-pink-600 hover:bg-pink-600 hover:text-black px-4 hover:bouder-transparent rounded-lg">
             Go!
